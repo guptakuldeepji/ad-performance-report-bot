@@ -1,0 +1,8 @@
+date,platform,campaign,impressions,clicks,cost,leads,conversions,conversion_value,ctr,cpc,cpl,cpa,roas
+2026-12-22,Google Ads,SAMPLE PMax - Shop,19500.0,390.0,8970.0,0.0,12.0,36000.0,2.0,23.0,,747.5,4.0134
+2026-12-22,Google Ads,SAMPLE Search - Generic,9100.0,240.0,8640.0,6.0,1.0,2450.0,2.6374,36.0,1440.0,8640.0,0.2836
+2026-12-22,Google Ads,SAMPLE Search - Brand,2300.0,345.0,5175.0,21.0,7.0,23100.0,15.0,15.0,246.4286,739.2857,4.4638
+2026-12-22,Meta Ads,SAMPLE Sales - Retargeting,10300.0,172.0,4380.0,0.0,6.0,13140.0,1.6699,25.4651,,730.0,3.0
+2026-12-22,Meta Ads,SAMPLE Lead Form - Delhi NCR,16050.0,251.0,3610.0,28.0,0.0,0.0,1.5639,14.3825,128.9286,,
+2026-12-22,Meta Ads,SAMPLE Awareness - Video,58500.0,88.0,2000.0,0.0,0.0,0.0,0.1504,22.7273,,,
+2026-12-22,Google Ads,SAMPLE Display - Remarketing,40000.0,120.0,1800.0,0.0,0.0,0.0,0.3,15.0,,,

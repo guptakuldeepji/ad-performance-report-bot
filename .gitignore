@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/*
+!reports/.gitkeep
+# Keep real ad exports out of git. Only the labelled samples are committed.
+data/
+*.xlsx
